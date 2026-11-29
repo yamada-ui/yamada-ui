@@ -17,8 +17,8 @@ catalog:
   "@tanstack/react-router": ^1.170.46
   "@types/yamljs": ^0.2.34
   "@typescript/native-preview": 7.0.0-dev.20260707.2
-  "@vitest/browser": ^5.1.0
-  "@vitest/browser-playwright": ^5.1.0
+  "@vitest/browser": ^5.1.1
+  "@vitest/browser-playwright": ^5.1.1
   "@vitest/ui": ^5.1.0
   "@vitejs/plugin-react": ^6.3.0
   commander: ^14.0.3
@@ -45,7 +45,7 @@ catalog:
   tsx: ^4.23.15
   typescript: ^6.0.3
   vite: ^8.3.8
-  vitest: ^5.1.0
+  vitest: ^5.1.1
   vitest-axe: ^0.1.0
   yamljs: ^0.3.0
 dedupeDirectDeps: true

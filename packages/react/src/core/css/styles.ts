@@ -2108,6 +2108,7 @@ export const vendorProperties = [
   "MozTransform",
   "MozTransformOrigin",
   "MozTransformStyle",
+  "MozUserFocus",
   "MozUserModify",
   "MozUserSelect",
   "MozWindowDragging",
@@ -2190,12 +2191,21 @@ export const vendorProperties = [
   "WebkitBackgroundClip",
   "WebkitBackgroundOrigin",
   "WebkitBackgroundSize",
+  "WebkitBorderAfterColor",
+  "WebkitBorderAfterStyle",
+  "WebkitBorderAfterWidth",
   "WebkitBorderBeforeColor",
   "WebkitBorderBeforeStyle",
   "WebkitBorderBeforeWidth",
   "WebkitBorderBottomLeftRadius",
   "WebkitBorderBottomRightRadius",
+  "WebkitBorderEndColor",
+  "WebkitBorderEndStyle",
+  "WebkitBorderEndWidth",
   "WebkitBorderImageSlice",
+  "WebkitBorderStartColor",
+  "WebkitBorderStartStyle",
+  "WebkitBorderStartWidth",
   "WebkitBorderTopLeftRadius",
   "WebkitBorderTopRightRadius",
   "WebkitBoxDecorationBreak",
@@ -2228,6 +2238,8 @@ export const vendorProperties = [
   "WebkitLineClamp",
   "WebkitLogicalHeight",
   "WebkitLogicalWidth",
+  "WebkitMarginAfter",
+  "WebkitMarginBefore",
   "WebkitMarginEnd",
   "WebkitMarginStart",
   "WebkitMaskAttachment",
@@ -2262,7 +2274,6 @@ export const vendorProperties = [
   "WebkitTextCombine",
   "WebkitTextDecorationColor",
   "WebkitTextDecorationLine",
-  "WebkitTextDecorationSkip",
   "WebkitTextDecorationStyle",
   "WebkitTextEmphasisColor",
   "WebkitTextEmphasisPosition",
@@ -2298,9 +2309,12 @@ export const vendorProperties = [
   "msScrollSnapY",
   "msTransition",
   "WebkitAnimation",
+  "WebkitBorderAfter",
   "WebkitBorderBefore",
+  "WebkitBorderEnd",
   "WebkitBorderImage",
   "WebkitBorderRadius",
+  "WebkitBorderStart",
   "WebkitColumnRule",
   "WebkitColumns",
   "WebkitFlex",
@@ -3067,7 +3081,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  animationTrigger?: StyleValueWithCondition<AnyString>
+  animationTrigger?: StyleValueWithCondition<
+    AnyString | CSS.Property.AnimationTrigger
+  >
   /**
    * ### appearance
    *
@@ -3374,7 +3390,9 @@ export interface StyleProps {
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source
    */
-  baselineSource?: StyleValueWithCondition<AnyString>
+  baselineSource?: StyleValueWithCondition<
+    AnyString | CSS.Property.BaselineSource
+  >
   /**
    * ### background
    *
@@ -4624,7 +4642,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  borderShape?: StyleValueWithCondition<AnyString>
+  borderShape?: StyleValueWithCondition<AnyString | CSS.Property.BorderShape>
   /**
    * ### border-spacing
    *
@@ -5229,7 +5247,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  caretAnimation?: StyleValueWithCondition<AnyString>
+  caretAnimation?: StyleValueWithCondition<
+    AnyString | CSS.Property.CaretAnimation
+  >
   /**
    * ### caret-color
    *
@@ -5431,7 +5451,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  columnHeight?: StyleValueWithCondition<AnyString>
+  columnHeight?: StyleValueWithCondition<AnyString | CSS.Property.ColumnHeight>
   /**
    * ### column-rule
    *
@@ -5671,7 +5691,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  columnWrap?: StyleValueWithCondition<AnyString>
+  columnWrap?: StyleValueWithCondition<AnyString | CSS.Property.ColumnWrap>
   /**
    * ### contain
    *
@@ -5835,7 +5855,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerBlockEndShape?: StyleValueWithCondition<AnyString>
+  cornerBlockEndShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerBlockEndShape
+  >
   /**
    * ### corner-block-start-shape
    *
@@ -5847,7 +5869,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerBlockStartShape?: StyleValueWithCondition<AnyString>
+  cornerBlockStartShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerBlockStartShape
+  >
   /**
    * ### corner-bottom-left-shape
    *
@@ -5859,7 +5883,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerBottomLeftShape?: StyleValueWithCondition<AnyString>
+  cornerBottomLeftShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerBottomLeftShape
+  >
   /**
    * ### corner-bottom-right-shape
    *
@@ -5871,7 +5897,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerBottomRightShape?: StyleValueWithCondition<AnyString>
+  cornerBottomRightShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerBottomRightShape
+  >
   /**
    * ### corner-bottom-shape
    *
@@ -5883,7 +5911,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerBottomShape?: StyleValueWithCondition<AnyString>
+  cornerBottomShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerBottomShape
+  >
   /**
    * ### corner-end-end-shape
    *
@@ -5895,7 +5925,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerEndEndShape?: StyleValueWithCondition<AnyString>
+  cornerEndEndShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerEndEndShape
+  >
   /**
    * ### corner-end-start-shape
    *
@@ -5907,7 +5939,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerEndStartShape?: StyleValueWithCondition<AnyString>
+  cornerEndStartShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerEndStartShape
+  >
   /**
    * ### corner-inline-end-shape
    *
@@ -5919,7 +5953,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerInlineEndShape?: StyleValueWithCondition<AnyString>
+  cornerInlineEndShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerInlineEndShape
+  >
   /**
    * ### corner-inline-start-shape
    *
@@ -5931,7 +5967,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerInlineStartShape?: StyleValueWithCondition<AnyString>
+  cornerInlineStartShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerInlineStartShape
+  >
   /**
    * ### corner-left-shape
    *
@@ -5943,7 +5981,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerLeftShape?: StyleValueWithCondition<AnyString>
+  cornerLeftShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerLeftShape
+  >
   /**
    * ### corner-right-shape
    *
@@ -5955,7 +5995,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerRightShape?: StyleValueWithCondition<AnyString>
+  cornerRightShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerRightShape
+  >
   /**
    * ### corner-shape
    *
@@ -5967,7 +6009,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerShape?: StyleValueWithCondition<AnyString>
+  cornerShape?: StyleValueWithCondition<AnyString | CSS.Property.CornerShape>
   /**
    * ### corner-start-end-shape
    *
@@ -5979,7 +6021,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerStartEndShape?: StyleValueWithCondition<AnyString>
+  cornerStartEndShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerStartEndShape
+  >
   /**
    * ### corner-start-start-shape
    *
@@ -5991,7 +6035,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerStartStartShape?: StyleValueWithCondition<AnyString>
+  cornerStartStartShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerStartStartShape
+  >
   /**
    * ### corner-top-left-shape
    *
@@ -6003,7 +6049,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerTopLeftShape?: StyleValueWithCondition<AnyString>
+  cornerTopLeftShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerTopLeftShape
+  >
   /**
    * ### corner-top-right-shape
    *
@@ -6015,7 +6063,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerTopRightShape?: StyleValueWithCondition<AnyString>
+  cornerTopRightShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerTopRightShape
+  >
   /**
    * ### corner-top-shape
    *
@@ -6027,7 +6077,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  cornerTopShape?: StyleValueWithCondition<AnyString>
+  cornerTopShape?: StyleValueWithCondition<
+    AnyString | CSS.Property.CornerTopShape
+  >
   /**
    * ### counter-increment
    *
@@ -6157,7 +6209,9 @@ export interface StyleProps {
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dynamic-range-limit
    */
-  dynamicRangeLimit?: StyleValueWithCondition<AnyString>
+  dynamicRangeLimit?: StyleValueWithCondition<
+    AnyString | CSS.Property.DynamicRangeLimit
+  >
   /**
    * ### empty-cells
    *
@@ -7443,7 +7497,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  interactivity?: StyleValueWithCondition<AnyString>
+  interactivity?: StyleValueWithCondition<
+    AnyString | CSS.Property.Interactivity
+  >
   /**
    * ### interest-delay
    *
@@ -7455,7 +7511,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  interestDelay?: StyleValueWithCondition<AnyString>
+  interestDelay?: StyleValueWithCondition<
+    AnyString | CSS.Property.InterestDelay
+  >
   /**
    * ### interest-delay-end
    *
@@ -7467,7 +7525,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  interestDelayEnd?: StyleValueWithCondition<AnyString>
+  interestDelayEnd?: StyleValueWithCondition<
+    AnyString | CSS.Property.InterestDelayEnd
+  >
   /**
    * ### interest-delay-start
    *
@@ -7479,7 +7539,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  interestDelayStart?: StyleValueWithCondition<AnyString>
+  interestDelayStart?: StyleValueWithCondition<
+    AnyString | CSS.Property.InterestDelayStart
+  >
   /**
    * ### interpolate-size
    *
@@ -9793,7 +9855,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  readingFlow?: StyleValueWithCondition<AnyString>
+  readingFlow?: StyleValueWithCondition<AnyString | CSS.Property.ReadingFlow>
   /**
    * ### reading-order
    *
@@ -9805,7 +9867,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  readingOrder?: StyleValueWithCondition<AnyString>
+  readingOrder?: StyleValueWithCondition<AnyString | CSS.Property.ReadingOrder>
   /**
    * ### resize
    *
@@ -10891,7 +10953,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  scrollMarkerGroup?: StyleValueWithCondition<AnyString>
+  scrollMarkerGroup?: StyleValueWithCondition<
+    AnyString | CSS.Property.ScrollMarkerGroup
+  >
   /**
    * ### scroll-padding
    *
@@ -11164,7 +11228,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  scrollTargetGroup?: StyleValueWithCondition<AnyString>
+  scrollTargetGroup?: StyleValueWithCondition<
+    AnyString | CSS.Property.ScrollTargetGroup
+  >
   /**
    * ### scroll-timeline
    *
@@ -11648,13 +11714,17 @@ export interface StyleProps {
   /**
    * ### text-decoration-inset
    *
-   * The CSS `text-decoration-inset` property.
+   * The <code>text-decoration-inset</code> CSS property offsets the start and end point of a text decoration. You can use this to shorten, lengthen, or shift the position of an underline, overline, or line-through.
+   *
+   * @baseline `Limited available`
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-inset
    *
    * @experimental
    */
-  textDecorationInset?: StyleValueWithCondition<AnyString>
+  textDecorationInset?: StyleValueWithCondition<
+    AnyString | CSS.Property.TextDecorationInset
+  >
   /**
    * ### text-decoration-line
    *
@@ -11988,7 +12058,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTrigger?: StyleValueWithCondition<AnyString>
+  timelineTrigger?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTrigger
+  >
   /**
    * ### timeline-trigger-activation-range
    *
@@ -12000,7 +12072,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerActivationRange?: StyleValueWithCondition<AnyString>
+  timelineTriggerActivationRange?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerActivationRange
+  >
   /**
    * ### timeline-trigger-activation-range-end
    *
@@ -12012,7 +12086,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerActivationRangeEnd?: StyleValueWithCondition<AnyString>
+  timelineTriggerActivationRangeEnd?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerActivationRangeEnd
+  >
   /**
    * ### timeline-trigger-activation-range-start
    *
@@ -12024,7 +12100,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerActivationRangeStart?: StyleValueWithCondition<AnyString>
+  timelineTriggerActivationRangeStart?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerActivationRangeStart
+  >
   /**
    * ### timeline-trigger-active-range
    *
@@ -12036,7 +12114,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerActiveRange?: StyleValueWithCondition<AnyString>
+  timelineTriggerActiveRange?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerActiveRange
+  >
   /**
    * ### timeline-trigger-active-range-end
    *
@@ -12048,7 +12128,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerActiveRangeEnd?: StyleValueWithCondition<AnyString>
+  timelineTriggerActiveRangeEnd?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerActiveRangeEnd
+  >
   /**
    * ### timeline-trigger-active-range-start
    *
@@ -12060,7 +12142,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerActiveRangeStart?: StyleValueWithCondition<AnyString>
+  timelineTriggerActiveRangeStart?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerActiveRangeStart
+  >
   /**
    * ### timeline-trigger-name
    *
@@ -12072,7 +12156,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerName?: StyleValueWithCondition<AnyString>
+  timelineTriggerName?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerName
+  >
   /**
    * ### timeline-trigger-source
    *
@@ -12084,7 +12170,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  timelineTriggerSource?: StyleValueWithCondition<AnyString>
+  timelineTriggerSource?: StyleValueWithCondition<
+    AnyString | CSS.Property.TimelineTriggerSource
+  >
   /**
    * ### top
    *
@@ -12300,7 +12388,7 @@ export interface StyleProps {
    *
    * @experimental
    */
-  triggerScope?: StyleValueWithCondition<AnyString>
+  triggerScope?: StyleValueWithCondition<AnyString | CSS.Property.TriggerScope>
   /**
    * If `true`, it clamps truncate a text after one line.
    */
@@ -12460,7 +12548,9 @@ export interface StyleProps {
    *
    * @experimental
    */
-  viewTransitionScope?: StyleValueWithCondition<AnyString>
+  viewTransitionScope?: StyleValueWithCondition<
+    AnyString | CSS.Property.ViewTransitionScope
+  >
   /**
    * ### visibility
    *
@@ -12637,7 +12727,8 @@ export interface StyleProps {
    *
    * The <code>zoom</code> CSS property scales the size of an element. Unlike the <code>transform</code> property, a zoomed element affects page layout.
    *
-   * @baseline `Newly available`
+   * @baseline `Widely available`
+   * @widely_available_date 2026-11-14
    * @newly_available_date 2024-05-14
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/zoom

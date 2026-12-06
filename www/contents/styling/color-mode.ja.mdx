@@ -26,17 +26,34 @@ Yamada UIには、アプリケーションのカラーモードを管理する�
 
 ## スコープ
 
-`ColorModeScope`を使用すると、ドキュメントのカラーモードを変更せずに、単一の子要素とその子孫（ポータルに描画される要素を含む）で、指定したモードに応じたCSSトークンを使用できます。スコープが入れ子になっている場合は、最も内側のスコープのモードが適用されます。
+`ColorModeScope`を使用すると、アプリケーションのカラーモードを変更せずに、ツリーの一部に対して強制的にカラーモードを適用することができます。`ColorModeScope`が入れ子になっている場合は、最も近いスコープのカラーモードが適用されます。
 
-```tsx preview
-<ColorModeScope colorMode="dark">
-  <Box w="full" p="md" bg="bg" color="fg">
-    ダークモードのトークン
-  </Box>
-</ColorModeScope>
+```tsx preview functional client
+const { colorMode } = useColorMode()
+
+return (
+  <VStack
+    alignItems="start"
+    transitionDuration="moderate"
+    transitionProperty="all"
+  >
+    <Text>The current colorMode is "{colorMode}"</Text>
+
+    <Button>Button</Button>
+
+    <ColorModeScope colorMode={antonym(colorMode)}>
+      <VStack alignItems="start" bg="bg" borderWidth="1px" p="lg" rounded="l2">
+        <Text color="fg">The current colorMode is "{antonym(colorMode)}"</Text>
+        <Button colorScheme="mono">Button</Button>
+      </VStack>
+    </ColorModeScope>
+  </VStack>
+)
 ```
 
-[`useColorMode`](/docs/hooks/use-color-mode)と[`useColorModeValue`](/docs/hooks/use-color-mode-value)は、引き続きアプリケーションのプロバイダーが提供するモードを参照します。`_dark`と`_light`のスタイル条件は、スコープの外側にある祖先要素にも一致します。例えば、ドキュメントがダークモードの場合、ライトモードのスコープ内にある子孫要素にも`_dark`が適用されることがあります。スコープのモードに合わせてスタイルを切り替えるには、セマンティックトークンを使用してください。
+:::warning
+`ColorModeScope`は、あくまでトークンのカラーモードを変更するのみです。[useColorMode](/docs/hooks/use-color-mode)と[useColorModeValue](/docs/hooks/use-color-mode-value)は、アプリケーションのプロバイダーが提供するカラーモードを参照します。
+:::
 
 ## ユーティリティ
 

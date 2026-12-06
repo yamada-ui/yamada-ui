@@ -24385,6 +24385,13 @@
   {
     "type": "fragment",
     "group": "Styling",
+    "hierarchy": { "1": "Color Mode", "2": "Scope" },
+    "pathname": "/docs/styling/color-mode#scope",
+    "title": "Scope"
+  },
+  {
+    "type": "fragment",
+    "group": "Styling",
     "hierarchy": { "1": "Color Mode", "2": "Utilities" },
     "pathname": "/docs/styling/color-mode#utilities",
     "title": "Utilities"

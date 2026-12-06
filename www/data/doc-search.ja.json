@@ -26137,6 +26137,13 @@
   {
     "type": "fragment",
     "group": "スタイル",
+    "hierarchy": { "1": "カラーモード", "2": "スコープ" },
+    "pathname": "/docs/styling/color-mode#scope",
+    "title": "スコープ"
+  },
+  {
+    "type": "fragment",
+    "group": "スタイル",
     "hierarchy": { "1": "カラーモード", "2": "ユーティリティ" },
     "pathname": "/docs/styling/color-mode#utilities",
     "title": "ユーティリティ"

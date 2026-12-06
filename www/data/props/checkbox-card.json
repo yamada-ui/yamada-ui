@@ -414,7 +414,7 @@
         "required": false
       },
       "wrap": {
-        "type": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"nowrap\" | \"revert-layer\" | \"revert\" | \"unset\" | \"wrap-reverse\" | \"wrap\" | AnyString ...",
+        "type": "\"-moz-initial\" | \"balance\" | \"inherit\" | \"initial\" | \"nowrap\" | \"revert-layer\" | \"revert\" | \"unset\" | \"wrap-reverse\" | \"wrap\" ...",
         "description": "The CSS `flex-wrap` property.",
         "required": false
       }
@@ -790,7 +790,7 @@
       "required": false
     },
     "wrap": {
-      "type": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"nowrap\" | \"revert-layer\" | \"revert\" | \"unset\" | \"wrap-reverse\" | \"wrap\" | AnyString ...",
+      "type": "\"-moz-initial\" | \"balance\" | \"inherit\" | \"initial\" | \"nowrap\" | \"revert-layer\" | \"revert\" | \"unset\" | \"wrap-reverse\" | \"wrap\" ...",
       "description": "The CSS `flex-wrap` property.",
       "required": false
     }

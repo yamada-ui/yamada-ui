@@ -1,5 +1,11 @@
 # @yamada-ui/utils
 
+## 2.4.1
+
+### Patch Changes
+
+- [#8117](https://github.com/yamada-ui/yamada-ui/pull/8117) [`2de8b38`](https://github.com/yamada-ui/yamada-ui/commit/2de8b38517912586336fbce7c635e5c919d083ee) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated dependencies.
+
 ## 2.4.0
 
 ### Minor Changes

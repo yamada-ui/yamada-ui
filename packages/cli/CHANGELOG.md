@@ -1,5 +1,12 @@
 # @yamada-ui/cli
 
+## 2.1.20
+
+### Patch Changes
+
+- Updated dependencies [[`2de8b38`](https://github.com/yamada-ui/yamada-ui/commit/2de8b38517912586336fbce7c635e5c919d083ee)]:
+  - @yamada-ui/utils@2.4.1
+
 ## 2.1.19
 
 ### Patch Changes

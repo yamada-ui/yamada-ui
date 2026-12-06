@@ -6,7 +6,7 @@
   "engines": {
     "node": ">=26.13.1"
   },
-  "packageManager": "pnpm@12.4.2",
+  "packageManager": "pnpm@12.26.0",
   "license": "MIT",
   "author": "Hirotomo Yamada <hirotomo.yamada@avap.co.jp>",
   "repository": {

@@ -11,7 +11,7 @@
     "typecheck": "tsgo",
     "lint": "oxlint . --max-warnings=0",
     "format": "pnpm -w format playgrounds/tanstack/start",
-    "yamada-cli": "pnpm -C ../../../packages/cli dev"
+    "yamada-ui": "pnpm -C ../../../packages/cli dev"
   },
   "dependencies": {
     "@tanstack/react-router": "catalog:",

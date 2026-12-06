@@ -1419,7 +1419,7 @@
     },
     "animationTrigger": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.AnimationTrigger>",
       "docs": {
         "animation-trigger": {
           "baseline": { "status": "Limited available" },
@@ -1756,7 +1756,7 @@
     },
     "baselineSource": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.BaselineSource>",
       "docs": {
         "baseline-source": {
           "baseline": { "status": "Limited available" },
@@ -2677,7 +2677,7 @@
     },
     "borderShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.BorderShape>",
       "docs": {
         "border-shape": {
           "baseline": { "status": "Limited available" },
@@ -3129,7 +3129,7 @@
     },
     "caretAnimation": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CaretAnimation>",
       "docs": {
         "caret-animation": {
           "deprecated": false,
@@ -3365,7 +3365,7 @@
     },
     "columnHeight": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ColumnHeight>",
       "docs": {
         "column-height": {
           "baseline": { "status": "Limited available" },
@@ -3642,7 +3642,7 @@
     },
     "columnWrap": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ColumnWrap>",
       "docs": {
         "column-wrap": {
           "baseline": { "status": "Limited available" },
@@ -3842,7 +3842,7 @@
     },
     "cornerBlockEndShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerBlockEndShape>",
       "docs": {
         "corner-block-end-shape": {
           "baseline": { "status": "Limited available" },
@@ -3855,7 +3855,7 @@
     },
     "cornerBlockStartShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerBlockStartShape>",
       "docs": {
         "corner-block-start-shape": {
           "baseline": { "status": "Limited available" },
@@ -3868,7 +3868,7 @@
     },
     "cornerBottomLeftShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerBottomLeftShape>",
       "docs": {
         "corner-bottom-left-shape": {
           "baseline": { "status": "Limited available" },
@@ -3881,7 +3881,7 @@
     },
     "cornerBottomRightShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerBottomRightShape>",
       "docs": {
         "corner-bottom-right-shape": {
           "baseline": { "status": "Limited available" },
@@ -3894,7 +3894,7 @@
     },
     "cornerBottomShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerBottomShape>",
       "docs": {
         "corner-bottom-shape": {
           "baseline": { "status": "Limited available" },
@@ -3907,7 +3907,7 @@
     },
     "cornerEndEndShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerEndEndShape>",
       "docs": {
         "corner-end-end-shape": {
           "baseline": { "status": "Limited available" },
@@ -3920,7 +3920,7 @@
     },
     "cornerEndStartShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerEndStartShape>",
       "docs": {
         "corner-end-start-shape": {
           "baseline": { "status": "Limited available" },
@@ -3933,7 +3933,7 @@
     },
     "cornerInlineEndShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerInlineEndShape>",
       "docs": {
         "corner-inline-end-shape": {
           "baseline": { "status": "Limited available" },
@@ -3946,7 +3946,7 @@
     },
     "cornerInlineStartShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerInlineStartShape>",
       "docs": {
         "corner-inline-start-shape": {
           "baseline": { "status": "Limited available" },
@@ -3959,7 +3959,7 @@
     },
     "cornerLeftShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerLeftShape>",
       "docs": {
         "corner-left-shape": {
           "baseline": { "status": "Limited available" },
@@ -3972,7 +3972,7 @@
     },
     "cornerRightShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerRightShape>",
       "docs": {
         "corner-right-shape": {
           "baseline": { "status": "Limited available" },
@@ -3985,7 +3985,7 @@
     },
     "cornerShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerShape>",
       "docs": {
         "corner-shape": {
           "baseline": { "status": "Limited available" },
@@ -3998,7 +3998,7 @@
     },
     "cornerStartEndShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerStartEndShape>",
       "docs": {
         "corner-start-end-shape": {
           "baseline": { "status": "Limited available" },
@@ -4011,7 +4011,7 @@
     },
     "cornerStartStartShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerStartStartShape>",
       "docs": {
         "corner-start-start-shape": {
           "baseline": { "status": "Limited available" },
@@ -4024,7 +4024,7 @@
     },
     "cornerTopLeftShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerTopLeftShape>",
       "docs": {
         "corner-top-left-shape": {
           "baseline": { "status": "Limited available" },
@@ -4037,7 +4037,7 @@
     },
     "cornerTopRightShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerTopRightShape>",
       "docs": {
         "corner-top-right-shape": {
           "baseline": { "status": "Limited available" },
@@ -4050,7 +4050,7 @@
     },
     "cornerTopShape": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.CornerTopShape>",
       "docs": {
         "corner-top-shape": {
           "baseline": { "status": "Limited available" },
@@ -4195,7 +4195,7 @@
     },
     "dynamicRangeLimit": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.DynamicRangeLimit>",
       "docs": {
         "dynamic-range-limit": {
           "baseline": { "status": "Limited available" },
@@ -5552,7 +5552,7 @@
     },
     "interactivity": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.Interactivity>",
       "docs": {
         "interactivity": {
           "baseline": { "status": "Limited available" },
@@ -5565,7 +5565,7 @@
     },
     "interestDelay": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.InterestDelay>",
       "docs": {
         "interest-delay": {
           "baseline": { "status": "Limited available" },
@@ -5578,7 +5578,7 @@
     },
     "interestDelayEnd": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.InterestDelayEnd>",
       "docs": {
         "interest-delay-end": {
           "baseline": { "status": "Limited available" },
@@ -5591,7 +5591,7 @@
     },
     "interestDelayStart": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.InterestDelayStart>",
       "docs": {
         "interest-delay-start": {
           "baseline": { "status": "Limited available" },
@@ -7615,7 +7615,7 @@
     },
     "readingFlow": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ReadingFlow>",
       "docs": {
         "reading-flow": {
           "baseline": { "status": "Limited available" },
@@ -7628,7 +7628,7 @@
     },
     "readingOrder": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ReadingOrder>",
       "docs": {
         "reading-order": {
           "baseline": { "status": "Limited available" },
@@ -8426,7 +8426,7 @@
     },
     "scrollMarkerGroup": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ScrollMarkerGroup>",
       "docs": {
         "scroll-marker-group": {
           "baseline": { "status": "Limited available" },
@@ -8682,7 +8682,7 @@
     },
     "scrollTargetGroup": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ScrollTargetGroup>",
       "docs": {
         "scroll-target-group": {
           "baseline": { "status": "Limited available" },
@@ -9217,11 +9217,12 @@
     },
     "textDecorationInset": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TextDecorationInset>",
       "docs": {
         "text-decoration-inset": {
+          "baseline": { "status": "Limited available" },
           "deprecated": false,
-          "description": "The CSS `text-decoration-inset` property.",
+          "description": "The <code>text-decoration-inset</code> CSS property offsets the start and end point of a text decoration. You can use this to shorten, lengthen, or shift the position of an underline, overline, or line-through.",
           "experimental": true,
           "see": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-inset"
         }
@@ -9618,7 +9619,7 @@
     },
     "timelineTrigger": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTrigger>",
       "docs": {
         "timeline-trigger": {
           "baseline": { "status": "Limited available" },
@@ -9631,7 +9632,7 @@
     },
     "timelineTriggerActivationRange": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerActivationRange>",
       "docs": {
         "timeline-trigger-activation-range": {
           "baseline": { "status": "Limited available" },
@@ -9644,7 +9645,7 @@
     },
     "timelineTriggerActivationRangeEnd": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerActivationRangeEnd>",
       "docs": {
         "timeline-trigger-activation-range-end": {
           "baseline": { "status": "Limited available" },
@@ -9657,7 +9658,7 @@
     },
     "timelineTriggerActivationRangeStart": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerActivationRangeStart>",
       "docs": {
         "timeline-trigger-activation-range-start": {
           "baseline": { "status": "Limited available" },
@@ -9670,7 +9671,7 @@
     },
     "timelineTriggerActiveRange": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerActiveRange>",
       "docs": {
         "timeline-trigger-active-range": {
           "baseline": { "status": "Limited available" },
@@ -9683,7 +9684,7 @@
     },
     "timelineTriggerActiveRangeEnd": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerActiveRangeEnd>",
       "docs": {
         "timeline-trigger-active-range-end": {
           "baseline": { "status": "Limited available" },
@@ -9696,7 +9697,7 @@
     },
     "timelineTriggerActiveRangeStart": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerActiveRangeStart>",
       "docs": {
         "timeline-trigger-active-range-start": {
           "baseline": { "status": "Limited available" },
@@ -9709,7 +9710,7 @@
     },
     "timelineTriggerName": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerName>",
       "docs": {
         "timeline-trigger-name": {
           "baseline": { "status": "Limited available" },
@@ -9722,7 +9723,7 @@
     },
     "timelineTriggerSource": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TimelineTriggerSource>",
       "docs": {
         "timeline-trigger-source": {
           "baseline": { "status": "Limited available" },
@@ -9907,7 +9908,7 @@
     },
     "triggerScope": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.TriggerScope>",
       "docs": {
         "trigger-scope": {
           "baseline": { "status": "Limited available" },
@@ -10104,7 +10105,7 @@
     },
     "viewTransitionScope": {
       "as": true,
-      "type": "StyleValueWithCondition<AnyString>",
+      "type": "StyleValueWithCondition<AnyString |CSS.Property.ViewTransitionScope>",
       "docs": {
         "view-transition-scope": {
           "baseline": { "status": "Limited available" },
@@ -10325,7 +10326,8 @@
       "docs": {
         "zoom": {
           "baseline": {
-            "status": "Newly available",
+            "status": "Widely available",
+            "widely_available_date": "2026-11-14",
             "newly_available_date": "2024-05-14"
           },
           "deprecated": false,

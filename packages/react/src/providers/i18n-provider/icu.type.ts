@@ -61,11 +61,10 @@ type ParseSelectBlock<
   D extends string = string,
 > = M extends `${infer H}{${infer R}`
   ? ReadBlock<"", R, ""> extends [infer T, infer M]
-    ?
-        | (ParseBlocks<FindBlocks<T>, D> & {
-            [M in Trim<Y>]: TransformOther<Trim<H>>
-          })
-        | ParseSelectBlock<Y, M, D>
+    ? | (ParseBlocks<FindBlocks<T>, D> & {
+          [M in Trim<Y>]: TransformOther<Trim<H>>
+        })
+      | ParseSelectBlock<Y, M, D>
     : never
   : never
 

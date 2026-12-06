@@ -72,11 +72,10 @@ export type StyleValueWithCondition<
   Y,
   M = unknown,
 > = M extends keyof ThemeTokens
-  ?
-      | ColorModeArray<ThemeTokens[M] | Y>
-      | ResponsiveWithConditionObject<ThemeTokens[M] | Y>
-      | ThemeTokens[M]
-      | Y
+  ? | ColorModeArray<ThemeTokens[M] | Y>
+    | ResponsiveWithConditionObject<ThemeTokens[M] | Y>
+    | ThemeTokens[M]
+    | Y
   : ColorModeArray<Y> | ResponsiveWithConditionObject<Y> | Y
 
 export type ExtractStyleValueWithCondition<Y> =

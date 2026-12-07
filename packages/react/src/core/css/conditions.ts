@@ -357,9 +357,9 @@ export const pseudoClasses = {
    */
   _firstChild: "& > *:first-child",
   /**
-   * The CSS `&:not(:focus-within, [data-focus-within])` pseudo-class.
+   * The CSS `&:is(:focus-within, [data-focus-within])` pseudo-class.
    */
-  _focusWithin: "&:not(:focus-within, [data-focus-within])",
+  _focusWithin: "&:is(:focus-within, [data-focus-within])",
   /**
    * The CSS `&:fullscreen` pseudo-class.
    */

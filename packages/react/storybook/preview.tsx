@@ -1,28 +1,16 @@
-import type { Preview, StoryContext } from "@storybook/react-vite"
+import type { Preview } from "@storybook/react-vite"
 import { useEffect } from "react"
-import { GLOBALS_UPDATED } from "storybook/internal/core-events"
-import { addons } from "storybook/preview-api"
 import { extendConfig, isRtl, UIProvider, useColorMode, VStack } from "../src"
 import { themes } from "./themes"
 
-const channel = addons.getChannel()
-
 const preview: Preview = {
   decorators: [
-    function (Story) {
+    function (Story, { globals }) {
       const { changeColorMode } = useColorMode()
 
       useEffect(() => {
-        const onUpdateGlobals = ({ globals }: StoryContext) => {
-          changeColorMode(globals.colorMode)
-        }
-
-        channel.on(GLOBALS_UPDATED, onUpdateGlobals)
-
-        return () => {
-          channel.off(GLOBALS_UPDATED, onUpdateGlobals)
-        }
-      }, [changeColorMode])
+        changeColorMode(globals.colorMode)
+      }, [changeColorMode, globals.colorMode])
 
       return <Story />
     },

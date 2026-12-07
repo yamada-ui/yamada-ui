@@ -1,5 +1,5 @@
 import type { Preview, StoryContext } from "@storybook/react-vite"
-import { useEffect } from "react"
+import { useEffect, useLayoutEffect } from "react"
 import { GLOBALS_UPDATED } from "storybook/internal/core-events"
 import { addons } from "storybook/preview-api"
 import { extendConfig, isRtl, UIProvider, useColorMode, VStack } from "../src"
@@ -33,6 +33,10 @@ const preview: Preview = {
       const config = extendConfig({ defaultColorMode })
       const unstyled = layout === "unstyled"
       const centered = layout === "centered"
+
+      useLayoutEffect(() => {
+        document.documentElement.dir = dir
+      }, [dir])
 
       if (unstyled)
         return (

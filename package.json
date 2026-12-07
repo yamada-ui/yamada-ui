@@ -55,11 +55,11 @@
     "@changesets/types": "^6.1.0",
     "@commitlint/cli": "^20.5.2",
     "@commitlint/config-conventional": "^20.5.0",
-    "@storybook/addon-a11y": "^10.6.9",
-    "@storybook/addon-docs": "^10.6.9",
-    "@storybook/cli": "^10.6.9",
-    "@storybook/react-vite": "^10.6.9",
-    "@storybook/test-runner": "^0.26.1",
+    "@storybook/addon-a11y": "^11.0.2",
+    "@storybook/addon-docs": "^11.0.2",
+    "@storybook/addon-vitest": "^11.0.2",
+    "@storybook/cli": "^11.0.2",
+    "@storybook/react-vite": "^11.0.2",
     "@types/node": "^25.9.9",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
@@ -77,12 +77,11 @@
     "oxlint-tsgolint": "catalog:",
     "picocolors": "catalog:",
     "rimraf": "catalog:",
-    "storybook": "^10.6.9",
+    "storybook": "^11.0.2",
     "tsdown": "^0.23.7",
     "tsx": "catalog:",
     "turbo": "^2.11.11",
     "typescript": "catalog:",
-    "vitest": "catalog:",
-    "wait-on": "^9.5.1"
+    "vitest": "catalog:"
   }
 }

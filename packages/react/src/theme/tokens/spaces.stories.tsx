@@ -9,7 +9,7 @@ import { spaces as semanticSpaces } from "../semantic-tokens/spaces"
 import { spaces } from "./spaces"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Spaces",
 }
 
 export default meta

@@ -7,7 +7,7 @@ import { Text } from "../../components/text"
 import { aspectRatios } from "./aspect-ratios"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Aspect Ratios",
 }
 
 export default meta

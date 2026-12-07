@@ -7,7 +7,7 @@ import { Text } from "../../components/text"
 import { lineHeights } from "./line-heights"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Line Heights",
 }
 
 export default meta

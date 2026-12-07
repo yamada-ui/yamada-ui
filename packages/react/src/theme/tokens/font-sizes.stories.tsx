@@ -7,7 +7,7 @@ import { Text } from "../../components/text"
 import { fontSizes } from "./font-sizes"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Font Sizes",
 }
 
 export default meta

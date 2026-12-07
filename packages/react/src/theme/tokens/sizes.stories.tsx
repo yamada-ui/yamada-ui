@@ -10,7 +10,7 @@ import { sizes as semanticSizes } from "../semantic-tokens/sizes"
 import { sizes } from "./sizes"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Sizes",
 }
 
 export default meta

@@ -5,7 +5,11 @@ import { fileURLToPath } from "node:url"
 const dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export const config: StorybookConfig = {
-  addons: ["@storybook/addon-docs", "@storybook/addon-a11y"],
+  addons: [
+    "@storybook/addon-docs",
+    "@storybook/addon-a11y",
+    "@storybook/addon-vitest",
+  ],
   core: { disableTelemetry: true },
   features: {
     actions: false,
@@ -15,6 +19,7 @@ export const config: StorybookConfig = {
   },
   framework: "@storybook/react-vite",
   stories: ["../src/**/*.@(mdx|stories.@(tsx))"],
+  storySorts: [{ order: ["Components", "Hooks", "Styled System", "Theme"] }],
   typescript: { reactDocgen: false },
   viteFinal: (config) => {
     if (config.resolve)

@@ -8,7 +8,7 @@ import { radii as semanticRadii } from "../semantic-tokens/radii"
 import { radii } from "./radii"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Radii",
 }
 
 export default meta

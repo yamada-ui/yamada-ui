@@ -111,11 +111,6 @@ const preview: Preview = {
     },
     docs: { codePanel: true },
     layout: "fullscreen",
-    options: {
-      storySort: {
-        order: ["Components", "Hooks", "Styled System", "Theme"],
-      },
-    },
     themes,
   },
 }

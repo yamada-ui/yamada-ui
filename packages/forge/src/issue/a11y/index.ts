@@ -125,28 +125,41 @@ async function getReport() {
     "utf-8",
   )
 
-  return JSON.parse(data) as Report
+  try {
+    return JSON.parse(data) as Report
+  } catch (error) {
+    throw new Error("Failed to parse report.json", { cause: error })
+  }
 }
 
-function getFailures({ testResults }: Report) {
+async function getTitle(file: string) {
+  const source = await readFile(file, "utf-8")
+
+  return source.match(/^\s*title: "([^"]+)"/m)?.[1]
+}
+
+async function getFailures({ testResults }: Report) {
   const failures: { [key: string]: { [key: string]: string[] } } = {}
 
-  testResults.forEach(({ assertionResults }) => {
-    assertionResults.forEach(({ ancestorTitles, failureMessages }) => {
-      if (!failureMessages.length) return
+  for (const { name, assertionResults } of testResults) {
+    const group = await getTitle(name)
+
+    if (!group) continue
+
+    for (const { failureMessages, title } of assertionResults) {
+      if (!failureMessages.length) continue
 
       const failureMessage = stripAnsi(failureMessages[0]!)
       const timeout =
         failureMessage.startsWith("Error:") &&
-        failureMessage.includes("Exceeded timeout")
-      const [group, name] = ancestorTitles
+        failureMessage.includes("Test timed out")
 
-      if (timeout) return
-      if (!group || !name) return
-      if (!group.startsWith("Components") && !group.startsWith("Hooks")) return
+      if (timeout) continue
+      if (!group.startsWith("Components") && !group.startsWith("Hooks"))
+        continue
 
       let categoryName = group
-      let storyName = name
+      let storyName = title
 
       const categoryNames = group.split(" / ")
 
@@ -156,16 +169,16 @@ function getFailures({ testResults }: Report) {
       }
 
       const details = failureMessage
-        .split("-----------------------------------")
-        .slice(1, -1)
+        .split("Expected the HTML found at")
+        .filter((detail) => detail.includes("Received:"))
         .map((detail) => detail.trim().replace(/^.*(?=Received:)/s, ""))
 
-      if (!details.length) return
+      if (!details.length) continue
 
       failures[categoryName] ??= {}
       failures[categoryName]![storyName] = details
-    })
-  })
+    }
+  }
 
   return failures
 }
@@ -244,7 +257,7 @@ function main() {
       spinner.start("Getting report")
 
       const report = await getReport()
-      const failures = getFailures(report)
+      const failures = await getFailures(report)
 
       spinner.succeed("Got report")
 
@@ -259,7 +272,9 @@ function main() {
 
           if (issue) {
             if (issue.body === body) {
-              spinner.info(`Skipped issue ${issue.number} ${categoryName}`)
+              return spinner.info(
+                `Skipped issue ${issue.number} ${categoryName}`,
+              )
             } else {
               await retryOnRateLimit(() =>
                 octokit.issues.update({
@@ -270,7 +285,9 @@ function main() {
                 }),
               )
 
-              spinner.info(`Updated issue ${issue.number} ${categoryName}`)
+              return spinner.info(
+                `Updated issue ${issue.number} ${categoryName}`,
+              )
             }
           } else {
             await retryOnRateLimit(() =>
@@ -284,7 +301,7 @@ function main() {
               }),
             )
 
-            spinner.info(`Created issue ${categoryName}`)
+            return spinner.info(`Created issue ${categoryName}`)
           }
         }),
       )

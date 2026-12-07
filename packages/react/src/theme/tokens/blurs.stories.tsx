@@ -7,7 +7,7 @@ import { Text } from "../../components/text"
 import { blurs } from "./blurs"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Blurs",
 }
 
 export default meta

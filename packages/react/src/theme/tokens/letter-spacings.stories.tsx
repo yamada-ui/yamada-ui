@@ -7,7 +7,7 @@ import { Text } from "../../components/text"
 import { letterSpacings } from "./letter-spacings"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Letter Spacings",
 }
 
 export default meta

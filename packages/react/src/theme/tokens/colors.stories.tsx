@@ -15,7 +15,7 @@ import {
 } from "../../utils"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Colors",
 }
 
 export default meta

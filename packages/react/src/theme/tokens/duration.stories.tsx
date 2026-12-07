@@ -9,7 +9,7 @@ import { Text } from "../../components/text"
 import { durations } from "./durations"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Durations",
 }
 
 export default meta

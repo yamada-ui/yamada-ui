@@ -7,7 +7,7 @@ import { Text } from "../../components/text"
 import { shadows } from "./shadows"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Shadows",
 }
 
 export default meta

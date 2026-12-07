@@ -9,7 +9,7 @@ import { Text } from "../../components/text"
 import { keyframes } from "./keyframes"
 
 const meta: Meta = {
-  title: "Theme / Tokens",
+  title: "Theme / Tokens / Keyframes",
 }
 
 export default meta

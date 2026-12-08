@@ -88,7 +88,7 @@ export function useAsyncFunc<Y extends FunctionReturningPromise>(
         },
       ) as ReturnType<Y>
     },
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react/use-memo, react-hooks/exhaustive-deps
     deps,
   )
 
@@ -112,7 +112,7 @@ export function useAsyncRetry<Y>(
     if (stateLoading) return
 
     setAttempt((currentAttempt) => currentAttempt + 1)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react/use-memo, react-hooks/exhaustive-deps
   }, [...deps, stateLoading])
 
   return { ...state, retry }

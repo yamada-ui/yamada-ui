@@ -52,7 +52,7 @@ export function useCallbackRef<Y extends (...args: any[]) => any>(
 
   return React.useCallback(
     ((...args) => callbackRef.current?.(...args)) as Y,
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react/use-memo, react-hooks/exhaustive-deps
     deps,
   )
 }

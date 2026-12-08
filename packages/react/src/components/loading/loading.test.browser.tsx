@@ -6,7 +6,7 @@ import { LoadingProvider, useLoading } from "./loading-provider"
 
 function Wrapper(props: PropsWithChildren) {
   return (
-    <DefaultProvider>
+    <DefaultProvider locale="en-US">
       <LoadingProvider {...props} />
     </DefaultProvider>
   )

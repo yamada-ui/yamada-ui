@@ -25683,6 +25683,35 @@
     "title": "Update the Provider"
   },
   {
+    "type": "fragment",
+    "group": "Theming",
+    "hierarchy": { "1": "Switching Themes", "2": "Scope" },
+    "pathname": "/docs/theming/switching-themes#scope",
+    "title": "Scope"
+  },
+  {
+    "type": "fragment",
+    "group": "Theming",
+    "hierarchy": {
+      "1": "Switching Themes",
+      "2": "Scope",
+      "3": "ThemeSchemeScope"
+    },
+    "pathname": "/docs/theming/switching-themes#themeschemescope",
+    "title": "ThemeSchemeScope"
+  },
+  {
+    "type": "fragment",
+    "group": "Theming",
+    "hierarchy": {
+      "1": "Switching Themes",
+      "2": "Scope",
+      "3": "SemanticTokenScope"
+    },
+    "pathname": "/docs/theming/switching-themes#semantictokenscope",
+    "title": "SemanticTokenScope"
+  },
+  {
     "type": "page",
     "group": "Theming",
     "pathname": "/docs/theming/tokens/animations",

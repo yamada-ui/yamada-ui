@@ -27444,6 +27444,35 @@
     "title": "プロバイダーを更新する"
   },
   {
+    "type": "fragment",
+    "group": "テーマ",
+    "hierarchy": { "1": "テーマの切り替え", "2": "スコープ" },
+    "pathname": "/docs/theming/switching-themes#scope",
+    "title": "スコープ"
+  },
+  {
+    "type": "fragment",
+    "group": "テーマ",
+    "hierarchy": {
+      "1": "テーマの切り替え",
+      "2": "スコープ",
+      "3": "ThemeSchemeScope"
+    },
+    "pathname": "/docs/theming/switching-themes#themeschemescope",
+    "title": "ThemeSchemeScope"
+  },
+  {
+    "type": "fragment",
+    "group": "テーマ",
+    "hierarchy": {
+      "1": "テーマの切り替え",
+      "2": "スコープ",
+      "3": "SemanticTokenScope"
+    },
+    "pathname": "/docs/theming/switching-themes#semantictokenscope",
+    "title": "SemanticTokenScope"
+  },
+  {
     "type": "page",
     "group": "テーマ",
     "pathname": "/docs/theming/tokens/animations",

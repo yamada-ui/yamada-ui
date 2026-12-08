@@ -59,6 +59,20 @@ await user.hover(page.getByRole("button"))
 
 These methods run through the real input pipeline and keep CDP pointer state consistent across the test.
 
+### Enable keyboard navigation for `user.tab()` on macOS WebKit
+
+WebKit on macOS sends Tab focus to text inputs only unless keyboard navigation is enabled, so `user.tab()` skips the `button` the test expects and `toHaveFocus` fails on a machine with the OS default. Chromium, and WebKit on Linux, tab through every focusable element.
+
+```bash
+defaults read NSGlobalDomain AppleKeyboardUIMode             # 0 or missing => keyboard navigation is off
+defaults write NSGlobalDomain AppleKeyboardUIMode -int 2     # enable it
+defaults delete NSGlobalDomain AppleKeyboardUIMode           # restore the default
+```
+
+The toggle is System Settings → Keyboard → Keyboard navigation, not Accessibility → Keyboard → Full Keyboard Access. No `launchOptions` value changes this, so normalise the OS setting instead. When you cannot, run `pnpm react test:webkit` in the same container as CI (`mcr.microsoft.com/playwright:v<playwright version>-noble`, see `.github/workflows/test-react.yml`).
+
+Do not drop `user.tab()` for a workaround: the keyboard navigation it exercises is the coverage the test exists for.
+
 ### Do not wrap in `act()`
 
 #### DO NOT

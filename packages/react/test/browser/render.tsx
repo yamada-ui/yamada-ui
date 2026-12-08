@@ -52,7 +52,7 @@ export async function render(
 
   if (withProvider)
     options.wrapper ??= (props: PropsWithChildren) => (
-      <DefaultProvider {...props} {...providerProps} />
+      <DefaultProvider locale="en-US" {...props} {...providerProps} />
     )
 
   const result = await originalRender(ui, options)
@@ -72,7 +72,7 @@ export function renderHook<Y, M>(
 ): Promise<OriginalRenderHookResult<Y, M>> {
   if (withProvider)
     options.wrapper ??= (props: PropsWithChildren) => (
-      <DefaultProvider {...props} {...providerProps} />
+      <DefaultProvider locale="en-US" {...props} {...providerProps} />
     )
 
   return originalRenderHook(renderCallback, options)

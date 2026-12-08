@@ -24,6 +24,37 @@ To apply color mode to [Style Props](/docs/styling/style-props), set an array.
 </Box>
 ```
 
+## Scope
+
+Use `ColorModeScope` to force a color mode for part of the tree without changing the application's color mode. When scopes are nested, the closest scope determines the color mode.
+
+```tsx preview functional client
+const { colorMode } = useColorMode()
+
+return (
+  <VStack
+    alignItems="start"
+    transitionDuration="moderate"
+    transitionProperty="all"
+  >
+    <Text>The current colorMode is "{colorMode}"</Text>
+
+    <Button>Button</Button>
+
+    <ColorModeScope colorMode={antonym(colorMode)}>
+      <VStack alignItems="start" bg="bg" borderWidth="1px" p="lg" rounded="l2">
+        <Text color="fg">The current colorMode is "{antonym(colorMode)}"</Text>
+        <Button colorScheme="mono">Button</Button>
+      </VStack>
+    </ColorModeScope>
+  </VStack>
+)
+```
+
+:::warning
+`ColorModeScope` only changes the color mode used to resolve tokens. [useColorMode](/docs/hooks/use-color-mode) and [useColorModeValue](/docs/hooks/use-color-mode-value) still use the color mode set by the application's provider.
+:::
+
 ## Utilities
 
 Yamada UI provides useful custom hooks for color mode.

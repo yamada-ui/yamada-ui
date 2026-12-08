@@ -24,6 +24,37 @@ Yamada UIには、アプリケーションのカラーモードを管理する�
 </Box>
 ```
 
+## スコープ
+
+`ColorModeScope`を使用すると、アプリケーションのカラーモードを変更せずに、ツリーの一部に対して強制的にカラーモードを適用することができます。`ColorModeScope`が入れ子になっている場合は、最も近いスコープのカラーモードが適用されます。
+
+```tsx preview functional client
+const { colorMode } = useColorMode()
+
+return (
+  <VStack
+    alignItems="start"
+    transitionDuration="moderate"
+    transitionProperty="all"
+  >
+    <Text>The current colorMode is "{colorMode}"</Text>
+
+    <Button>Button</Button>
+
+    <ColorModeScope colorMode={antonym(colorMode)}>
+      <VStack alignItems="start" bg="bg" borderWidth="1px" p="lg" rounded="l2">
+        <Text color="fg">The current colorMode is "{antonym(colorMode)}"</Text>
+        <Button colorScheme="mono">Button</Button>
+      </VStack>
+    </ColorModeScope>
+  </VStack>
+)
+```
+
+:::warning
+`ColorModeScope`は、あくまでトークンのカラーモードを変更するのみです。[useColorMode](/docs/hooks/use-color-mode)と[useColorModeValue](/docs/hooks/use-color-mode-value)は、アプリケーションのプロバイダーが提供するカラーモードを参照します。
+:::
+
 ## ユーティリティ
 
 Yamada UIには、カラーモードの便利なカスタムフックを提供しています。

@@ -33,7 +33,7 @@ export function render(
 
   if (withProvider)
     options.wrapper ??= (props: PropsWithChildren) => (
-      <DefaultProvider {...props} {...providerProps} />
+      <DefaultProvider locale="en-US" {...props} {...providerProps} />
     )
 
   const result = originalRender(ui, options)
@@ -85,7 +85,7 @@ export function renderHook<
 ) {
   if (withProvider)
     options.wrapper ??= (props: PropsWithChildren) => (
-      <DefaultProvider {...props} {...providerProps} />
+      <DefaultProvider locale="en-US" {...props} {...providerProps} />
     )
 
   return originalRenderHook<Y, M, D, H, R>(render, options)

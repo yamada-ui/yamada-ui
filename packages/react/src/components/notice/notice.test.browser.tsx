@@ -8,7 +8,7 @@ import { useNotice } from "./use-notice"
 
 function Wrapper(props: PropsWithChildren) {
   return (
-    <DefaultProvider>
+    <DefaultProvider locale="en-US">
       <NoticeProvider {...props} />
     </DefaultProvider>
   )

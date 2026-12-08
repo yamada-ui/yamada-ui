@@ -158,3 +158,42 @@ const App = () => {
 ```
 
 ::::
+
+## Scope
+
+### ThemeSchemeScope
+
+Use `ThemeSchemeScope` to apply a theme scheme to part of the tree without changing the application's theme. When scopes are nested, the closest scope determines the theme scheme.
+
+```tsx preview
+<ThemeSchemeScope themeScheme="pink">
+  <VStack>
+    <Text>The current scheme is "pink"</Text>
+
+    <Wrap gap="md" alignItems="center">
+      <Badge colorScheme="primary">Primary</Badge>
+      <Badge colorScheme="secondary">Secondary</Badge>
+      <Tag colorScheme="primary">Primary</Tag>
+      <Tag colorScheme="secondary">Secondary</Tag>
+    </Wrap>
+  </VStack>
+</ThemeSchemeScope>
+```
+
+:::warning
+`ThemeSchemeScope` only changes the theme scheme used to resolve tokens. `useTheme` still reads the theme supplied by the application's provider.
+:::
+
+### SemanticTokenScope
+
+Use `SemanticTokenScope` to override semantic tokens for part of the tree. When scopes are nested, the closest scope's overrides take precedence.
+
+```tsx preview
+<SemanticTokenScope tokens={{ colorSchemes: { primary: "pink" } }}>
+  <VStack alignItems="start">
+    <Text>The primary color is "pink"</Text>
+
+    <Button colorScheme="primary">Primary</Button>
+  </VStack>
+</SemanticTokenScope>
+```

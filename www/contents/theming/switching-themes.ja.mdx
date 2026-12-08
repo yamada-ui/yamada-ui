@@ -158,3 +158,42 @@ const App = () => {
 ```
 
 ::::
+
+## スコープ
+
+### ThemeSchemeScope
+
+`ThemeSchemeScope`を使用すると、アプリケーションのテーマを変更せずに、ツリーの一部に対して強制的にテーマを適用することができます。`ThemeSchemeScope`が入れ子になっている場合は、最も近いスコープのテーマが適用されます。
+
+```tsx preview
+<ThemeSchemeScope themeScheme="pink">
+  <VStack>
+    <Text>The current scheme is "pink"</Text>
+
+    <Wrap gap="md" alignItems="center">
+      <Badge colorScheme="primary">Primary</Badge>
+      <Badge colorScheme="secondary">Secondary</Badge>
+      <Tag colorScheme="primary">Primary</Tag>
+      <Tag colorScheme="secondary">Secondary</Tag>
+    </Wrap>
+  </VStack>
+</ThemeSchemeScope>
+```
+
+:::warning
+`ThemeSchemeScope`は、あくまでトークンのテーマを変更するのみです。`useTheme`は、アプリケーションのプロバイダーが提供するテーマを参照します。
+:::
+
+### SemanticTokenScope
+
+`SemanticTokenScope`を使用すると、ツリーの一部に対して強制的にセマンティックトークンを上書きできます。`SemanticTokenScope`が入れ子になっている場合は、最も近いスコープのセマンティックトークンが適用されます。
+
+```tsx preview
+<SemanticTokenScope tokens={{ colorSchemes: { primary: "pink" } }}>
+  <VStack alignItems="start">
+    <Text>The primary color is "pink"</Text>
+
+    <Button colorScheme="primary">Primary</Button>
+  </VStack>
+</SemanticTokenScope>
+```

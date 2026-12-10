@@ -1,8 +1,5 @@
-import type { StoryContext } from "@storybook/react-vite"
-import { useCallback, useEffect } from "react"
-import { GLOBALS_UPDATED } from "storybook/internal/core-events"
-import { Addon_TypesEnum } from "storybook/internal/types"
-import { addons, useParameter } from "storybook/manager-api"
+import { useEffect } from "react"
+import { addons, types, useGlobals, useParameter } from "storybook/manager-api"
 import { themes } from "./themes"
 
 try {
@@ -16,39 +13,22 @@ try {
 
 addons.register("storybook/color-mode", function (api) {
   addons.add("storybook/color-mode", {
-    type: Addon_TypesEnum.TOOL,
+    type: types.TOOL,
     match: ({ viewMode }) => viewMode === "story" || viewMode === "docs",
     render: function ColorMode() {
-      const { colorMode = "light" } = api.getGlobals()
+      const [globals] = useGlobals()
+      const { colorMode } = globals
       const customThemes = useParameter("themes", themes)
-      const channel = api.getChannel()
-
-      const setTheme = useCallback(
-        (colorMode: string) => {
-          const theme = customThemes[colorMode as keyof typeof customThemes]
-
-          api.setOptions({ theme })
-
-          window.localStorage.setItem("theme", JSON.stringify(theme))
-        },
-        [customThemes],
-      )
 
       useEffect(() => {
-        if (channel) {
-          const onUpdateGlobals = ({ globals }: StoryContext) => {
-            const { colorMode = "light" } = globals
+        if (!colorMode) return
 
-            setTheme(colorMode)
-          }
+        const theme = customThemes[colorMode as keyof typeof customThemes]
 
-          channel.on(GLOBALS_UPDATED, onUpdateGlobals)
+        api.setOptions({ theme })
 
-          return () => {
-            channel.off(GLOBALS_UPDATED, onUpdateGlobals)
-          }
-        }
-      }, [channel, colorMode, customThemes, setTheme])
+        window.localStorage.setItem("theme", JSON.stringify(theme))
+      }, [colorMode, customThemes])
 
       return null
     },

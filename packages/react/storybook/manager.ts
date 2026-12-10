@@ -16,8 +16,7 @@ addons.register("storybook/color-mode", function (api) {
     type: types.TOOL,
     match: ({ viewMode }) => viewMode === "story" || viewMode === "docs",
     render: function ColorMode() {
-      const [globals] = useGlobals()
-      const { colorMode } = globals
+      const [{ colorMode }] = useGlobals()
       const customThemes = useParameter("themes", themes)
 
       useEffect(() => {

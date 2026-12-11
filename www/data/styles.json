@@ -1050,6 +1050,19 @@
           "see": "https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@supports"
         }
       }
+    },
+    "_viewTransition": {
+      "properties": ["@view-transition"],
+      "type": "StyleValueWithCondition<{ navigation?: \"auto\" | \"none\"; types?: string }>",
+      "docs": {
+        "view-transition": {
+          "baseline": { "status": "Limited available" },
+          "deprecated": false,
+          "description": "The <code>@view-transition</code> CSS rule sets whether a document opts-in to transitions between documents in a multi-page application. Both the old and new document must opt-in for a transition to be triggered.",
+          "experimental": false,
+          "see": "https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@view-transition"
+        }
+      }
     }
   },
   "pseudo": {

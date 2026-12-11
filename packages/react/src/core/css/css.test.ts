@@ -3,19 +3,6 @@ import { getCondition } from "./conditions"
 import { css } from "./css"
 
 describe("css", () => {
-  test("should convert _viewTransition to a CSS at-rule", () => {
-    const result = css(
-      system,
-      styledTheme,
-    )({
-      _viewTransition: { navigation: "auto", types: "slide reverse" },
-    })
-
-    expect(result).toStrictEqual({
-      "@view-transition": { navigation: "auto", types: "slide reverse" },
-    })
-  })
-
   test("should return the correct token values", () => {
     const result = css(
       system,

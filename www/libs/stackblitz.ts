@@ -583,7 +583,7 @@ const EXTERNAL_MODULES: ExternalModules = {
   "remark-gfm": "remarkGfm",
   dayjs: "dayjs",
   "@faker-js/faker": ["faker"],
-  "@lucide/lab": ["burger"],
+  "@lucide/lab": ["pacMan"],
 }
 const EXCLUDED_REACT_EXPORTS = new Set([
   "__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE",

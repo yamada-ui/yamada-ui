@@ -94,8 +94,6 @@ jobs:
 
       - name: Install
         uses: $/.github/composite-actions/install
-        with:
-          filters: ". ./packages/**"
 
       - name: Run lint
         run: pnpm turbo run lint --affected

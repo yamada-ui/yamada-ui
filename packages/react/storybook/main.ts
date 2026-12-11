@@ -12,6 +12,7 @@ export const config: StorybookConfig = {
     backgrounds: false,
     controls: false,
     interactions: false,
+    sidebarOnboardingChecklist: false,
   },
   framework: "@storybook/react-vite",
   stories: ["../src/**/*.@(mdx|stories.@(tsx))"],

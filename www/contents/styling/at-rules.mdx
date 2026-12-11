@@ -179,6 +179,20 @@ To use arbitrary queries, use `query`.
 Animations have their own documentation. See [Animations](/docs/styling/animation) for more details.
 :::
 
+## @view-transition
+
+Use `_viewTransition` at the top level of your [global styles](/docs/theming/styles/global-styles) to configure [@view-transition](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@view-transition). Set `navigation: "auto"` on both the outgoing and incoming pages to enable transitions between documents on the same origin.
+
+```tsx
+import { defineStyles } from "@yamada-ui/react"
+
+export const globalStyle = defineStyles.globalStyle({
+  _viewTransition: { navigation: "auto", types: "slide" },
+})
+```
+
+The optional `types` descriptor accepts space-separated names. Target one with `:root:active-view-transition-type(slide)` to customize the animation for that type.
+
 ## Arbitrary at-rules
 
 To use arbitrary at-rules, use `css`.

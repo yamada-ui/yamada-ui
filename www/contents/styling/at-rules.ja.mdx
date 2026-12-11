@@ -179,6 +179,22 @@ description: Yamada UIは、CSSのアットルールをサポートしていま�
 アニメーションは、別にドキュメントがあります。詳しくは、[アニメーション](/docs/styling/animation)をご覧ください。
 :::
 
+## @view-transition
+
+[@view-transition](https://developer.mozilla.org/ja/docs/Web/CSS/Reference/At-rules/@view-transition)を設定するには、[グローバルスタイル](/docs/theming/styles/global-styles)のトップレベルで`_viewTransition`を使用します。同一オリジンのページ間遷移を有効にするには、遷移元と遷移先の両方で`navigation: "auto"`を指定します。
+
+```tsx
+import { defineStyles } from "@yamada-ui/react"
+
+export const globalStyle = defineStyles.globalStyle({
+  _viewTransition: { navigation: "auto", types: "slide" },
+})
+```
+
+任意の`types`記述子には、空白区切りで複数の名前を指定できます。`:root:active-view-transition-type(slide)`のようなセレクターで、種類ごとにアニメーションを変更できます。
+
+`::view-transition`には`_viewTransitionRoot`を使います。`_viewTransitionGroup`、`_viewTransitionImagePair`、`_viewTransitionNew`、`_viewTransitionOld`はすべての名前（`*`）に一致します。特定の名前に適用するには、`"::view-transition-new(hero)"`のようなセレクターを使います。
+
 ## 任意のアットルール
 
 任意のアットルールを使用する場合は、cssを使用してスタイルを適用します。

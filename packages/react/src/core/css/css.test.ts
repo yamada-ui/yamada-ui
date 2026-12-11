@@ -3,6 +3,38 @@ import { getCondition } from "./conditions"
 import { css } from "./css"
 
 describe("css", () => {
+  test("should convert _viewTransition to a CSS at-rule", () => {
+    const result = css(
+      system,
+      styledTheme,
+    )({
+      _viewTransition: { navigation: "auto", types: "slide reverse" },
+    })
+
+    expect(result).toStrictEqual({
+      "@view-transition": { navigation: "auto", types: "slide reverse" },
+    })
+  })
+
+  test.each([
+    ["_viewTransitionGroup", "&::view-transition-group(*)"],
+    ["_viewTransitionImagePair", "&::view-transition-image-pair(*)"],
+    ["_viewTransitionNew", "&::view-transition-new(*)"],
+    ["_viewTransitionOld", "&::view-transition-old(*)"],
+    ["_viewTransitionRoot", "&::view-transition"],
+  ] as const)("should convert %s to %s", (prop, selector) => {
+    const result = css(
+      system,
+      styledTheme,
+    )({
+      [prop]: { animationDuration: "300ms" },
+    })
+
+    expect(result).toStrictEqual({
+      [selector]: { animationDuration: "300ms" },
+    })
+  })
+
   test("should return the correct token values", () => {
     const result = css(
       system,

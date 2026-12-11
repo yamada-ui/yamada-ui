@@ -293,4 +293,8 @@ export const atRuleProps = {
     type: `{ ${["query?: AnyString", "css?: CSSObject"].join(";")} }[]`,
     variableLength: true,
   },
+  _viewTransition: {
+    type: `{ navigation?: "auto" | "none"; types?: string }`,
+    properties: ["@view-transition"],
+  },
 } as const satisfies { [key: string]: StyleConfig }

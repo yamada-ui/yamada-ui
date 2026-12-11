@@ -16,5 +16,10 @@
   "_scrollbarThumb": "&::-webkit-scrollbar-thumb",
   "_scrollbarTrack": "&::-webkit-scrollbar-track",
   "_scrollbarTrackPiece": "&::-webkit-scrollbar-track-piece",
-  "_selection": "&::selection"
+  "_selection": "&::selection",
+  "_viewTransitionGroup": "&::view-transition-group(*)",
+  "_viewTransitionImagePair": "&::view-transition-image-pair(*)",
+  "_viewTransitionNew": "&::view-transition-new(*)",
+  "_viewTransitionOld": "&::view-transition-old(*)",
+  "_viewTransitionRoot": "&::view-transition"
 }

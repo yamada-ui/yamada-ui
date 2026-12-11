@@ -290,6 +290,26 @@ export const pseudoElements = {
    * The CSS `&::selection` pseudo-element.
    */
   _selection: "&::selection",
+  /**
+   * The CSS `&::view-transition-group(*)` pseudo-element.
+   */
+  _viewTransitionGroup: "&::view-transition-group(*)",
+  /**
+   * The CSS `&::view-transition-image-pair(*)` pseudo-element.
+   */
+  _viewTransitionImagePair: "&::view-transition-image-pair(*)",
+  /**
+   * The CSS `&::view-transition-new(*)` pseudo-element.
+   */
+  _viewTransitionNew: "&::view-transition-new(*)",
+  /**
+   * The CSS `&::view-transition-old(*)` pseudo-element.
+   */
+  _viewTransitionOld: "&::view-transition-old(*)",
+  /**
+   * The CSS `&::view-transition` pseudo-element.
+   */
+  _viewTransitionRoot: "&::view-transition",
 } as const
 
 export type PseudoElements = typeof pseudoElements

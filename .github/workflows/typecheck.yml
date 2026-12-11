@@ -33,6 +33,8 @@ jobs:
 
       - name: Install
         uses: $/.github/composite-actions/install
+        with:
+          filters: ". ./packages/**"
 
       - name: Run Typecheck
         run: pnpm turbo run typecheck --filter="{./packages/**}[$TURBO_SCM_BASE]"
@@ -67,6 +69,8 @@ jobs:
 
       - name: Install
         uses: $/.github/composite-actions/install
+        with:
+          filters: ". ./packages/** ./playgrounds/**"
 
       - name: Run Typecheck
         run: pnpm -r --filter="{playgrounds}[$TURBO_SCM_BASE]" --workspace-concurrency=1 --stream run typecheck

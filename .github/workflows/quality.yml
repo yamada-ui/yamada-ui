@@ -94,6 +94,8 @@ jobs:
 
       - name: Install
         uses: $/.github/composite-actions/install
+        with:
+          filters: ". ./packages/**"
 
       - name: Run lint
         run: pnpm turbo run lint --affected
@@ -132,6 +134,8 @@ jobs:
       - name: Install
         if: steps.changed-files.outputs.any_changed == 'true'
         uses: $/.github/composite-actions/install
+        with:
+          filters: ".>oxfmt"
 
       - name: Run format
         if: steps.changed-files.outputs.any_changed == 'true'

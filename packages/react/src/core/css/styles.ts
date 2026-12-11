@@ -2041,7 +2041,6 @@ export const atRuleStyles = {
   _print: { properties: ["@media print"] },
   _startingStyle: { properties: ["@starting-style"] },
   _supports: { transform: transforms.supports },
-  _viewTransition: { properties: ["@view-transition"] },
 } as const satisfies StyleConfigs
 
 export type Styles = typeof styles
@@ -2769,19 +2768,6 @@ export interface StyleProps {
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@supports
    */
   _supports?: { css?: CSSObject; query?: AnyString }[]
-  /**
-   * ### view-transition
-   *
-   * The <code>@view-transition</code> CSS rule sets whether a document opts-in to transitions between documents in a multi-page application. Both the old and new document must opt-in for a transition to be triggered.
-   *
-   * @baseline `Limited available`
-   *
-   * @see https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@view-transition
-   */
-  _viewTransition?: StyleValueWithCondition<{
-    navigation?: "auto" | "none"
-    types?: string
-  }>
   /**
    * ### accent-color
    *

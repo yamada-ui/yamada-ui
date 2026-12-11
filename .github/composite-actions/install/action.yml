@@ -32,4 +32,5 @@ runs:
         FILTERS: ${{ inputs.filters }}
       run: |
         read -ra filters <<< "$FILTERS"
-        pnpm install --ignore-scripts --frozen-lockfile "${filters[@]}"
+        args=("${filters[@]/#/--filter=}")
+        pnpm install --ignore-scripts --frozen-lockfile "${args[@]}"

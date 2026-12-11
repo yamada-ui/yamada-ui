@@ -156,6 +156,8 @@ describe("<Snacks />", () => {
   test("pauses duration on mouse enter and resumes on mouse leave", async () => {
     vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
 
+    const DURATION = 2000
+
     const TestHover: FC = () => {
       const { snack, snacks } = useSnacks()
 
@@ -166,7 +168,7 @@ describe("<Snacks />", () => {
             onClick={() =>
               snack({
                 description: "Hover me",
-                duration: 200,
+                duration: DURATION,
                 title: "Hover test",
               })
             }
@@ -189,13 +191,13 @@ describe("<Snacks />", () => {
 
     await user.hover(snackItem)
 
-    await vi.advanceTimersByTimeAsync(350)
+    await vi.advanceTimersByTimeAsync(DURATION + 1000)
 
     await expect.element(snackTitle).toBeInTheDocument()
 
     await user.unhover(snackItem)
 
-    await vi.advanceTimersByTimeAsync(200)
+    await vi.advanceTimersByTimeAsync(DURATION + 1000)
 
     await expect.element(snackTitle.query()).not.toBeInTheDocument()
   })

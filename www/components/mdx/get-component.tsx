@@ -2,7 +2,7 @@ import type { CSSProps, Tree } from "@yamada-ui/react"
 import type { ComponentType } from "react"
 import type { Transform } from "sucrase"
 import { faker } from "@faker-js/faker"
-import { burger } from "@lucide/lab"
+import { pacMan } from "@lucide/lab"
 import * as Components from "@yamada-ui/react"
 import {
   Avatar,
@@ -432,7 +432,6 @@ function SidebarUserMenuButton() {
 
 const components = {
   AnimatePresence,
-  burger,
   columnHelper,
   columns,
   columnsFull,
@@ -443,6 +442,7 @@ const components = {
   faker,
   Markdown,
   marqueeItems,
+  pacMan,
   React,
   remarkGfm,
   SidebarDocumentMenuButton,

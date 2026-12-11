@@ -1,7 +1,7 @@
 import type { FC } from "react"
 import type { IconProps } from "./icon"
 import type { IconNames } from "./icons"
-import { burger } from "@lucide/lab"
+import { pacMan } from "@lucide/lab"
 import { a11y, render } from "#test"
 import { icons } from "./"
 import { GhostIcon } from "./icons"
@@ -63,7 +63,7 @@ describe("Lucide icon", () => {
 
 describe("<LucideIcon />", () => {
   test("renders Icon correctly", () => {
-    const { container } = render(<LucideIcon iconNode={burger} />)
+    const { container } = render(<LucideIcon iconNode={pacMan} />)
 
     expect(container.firstChild).toHaveClass("ui-icon")
     expect(container.firstChild?.nodeName).toBe("svg")

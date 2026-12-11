@@ -1,5 +1,5 @@
 import type { Meta, StoryFn } from "@storybook/react-vite"
-import { burger } from "@lucide/lab"
+import { pacMan } from "@lucide/lab"
 import { FaRobot } from "react-icons/fa"
 import { HStack } from "../stack"
 import { GhostIcon, LucideIcon } from "./"
@@ -51,5 +51,5 @@ export const As: Story = () => {
 }
 
 export const Lab: Story = () => {
-  return <LucideIcon color="fg.muted" fontSize="4xl" iconNode={burger} />
+  return <LucideIcon color="fg.muted" fontSize="4xl" iconNode={pacMan} />
 }

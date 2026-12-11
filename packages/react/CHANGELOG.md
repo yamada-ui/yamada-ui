@@ -1,5 +1,17 @@
 # @yamada-ui/react
 
+## 2.3.6
+
+### Patch Changes
+
+- [#8143](https://github.com/yamada-ui/yamada-ui/pull/8143) [`a13fafb`](https://github.com/yamada-ui/yamada-ui/commit/a13fafb658de88b40afa18912e2c8348672f4d38) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated icons.
+
+- [#8143](https://github.com/yamada-ui/yamada-ui/pull/8143) [`a13fafb`](https://github.com/yamada-ui/yamada-ui/commit/a13fafb658de88b40afa18912e2c8348672f4d38) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated dependencies.
+
+- [#8143](https://github.com/yamada-ui/yamada-ui/pull/8143) [`a13fafb`](https://github.com/yamada-ui/yamada-ui/commit/a13fafb658de88b40afa18912e2c8348672f4d38) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated style props.
+
+- [#8131](https://github.com/yamada-ui/yamada-ui/pull/8131) [`00f1861`](https://github.com/yamada-ui/yamada-ui/commit/00f1861c5476b1f4e37701b748790092b4b50a07) Thanks [@bmthd](https://github.com/bmthd)! - Fixed `_focusWithin`, `_groupFocusWithin`, and `_peerFocusWithin` applying styles when focus is not within the element.
+
 ## 2.3.5
 
 ### Patch Changes

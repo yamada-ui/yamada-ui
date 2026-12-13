@@ -11,7 +11,7 @@
     "typecheck": "react-router typegen && tsgo",
     "lint": "react-router typegen && oxlint . --max-warnings=0",
     "format": "pnpm -w format playgrounds/react-router/framework",
-    "yamada-cli": "pnpm -C ../../../packages/cli dev"
+    "yamada-ui": "pnpm -C ../../../packages/cli dev"
   },
   "dependencies": {
     "@react-router/node": "^7.18.7",

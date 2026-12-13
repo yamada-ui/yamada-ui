@@ -2,6 +2,7 @@
   "replace": {
     "main": "dist/index.mjs",
     "bin": {
+      "yamada-ui": "dist/index.mjs",
       "yamada-cli": "dist/index.mjs"
     }
   }

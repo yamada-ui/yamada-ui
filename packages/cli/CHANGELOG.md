@@ -1,5 +1,13 @@
 # @yamada-ui/cli
 
+## 2.1.21
+
+### Patch Changes
+
+- [#8123](https://github.com/yamada-ui/yamada-ui/pull/8123) [`d850471`](https://github.com/yamada-ui/yamada-ui/commit/d85047173cd9a47522050f2a938a410056372449) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated dependencies.
+
+- [#8153](https://github.com/yamada-ui/yamada-ui/pull/8153) [`dd2a4ee`](https://github.com/yamada-ui/yamada-ui/commit/dd2a4ee87f90fa76ef2bb63c9d07825031bd2455) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated dependencies.
+
 ## 2.1.20
 
 ### Patch Changes

@@ -5847,7 +5847,7 @@ export interface StyleProps {
   /**
    * ### corner-block-end-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5861,7 +5861,7 @@ export interface StyleProps {
   /**
    * ### corner-block-start-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5875,7 +5875,7 @@ export interface StyleProps {
   /**
    * ### corner-bottom-left-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5889,7 +5889,7 @@ export interface StyleProps {
   /**
    * ### corner-bottom-right-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5903,7 +5903,7 @@ export interface StyleProps {
   /**
    * ### corner-bottom-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5917,7 +5917,7 @@ export interface StyleProps {
   /**
    * ### corner-end-end-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5931,7 +5931,7 @@ export interface StyleProps {
   /**
    * ### corner-end-start-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5945,7 +5945,7 @@ export interface StyleProps {
   /**
    * ### corner-inline-end-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5959,7 +5959,7 @@ export interface StyleProps {
   /**
    * ### corner-inline-start-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5973,7 +5973,7 @@ export interface StyleProps {
   /**
    * ### corner-left-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -5987,7 +5987,7 @@ export interface StyleProps {
   /**
    * ### corner-right-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -6001,7 +6001,7 @@ export interface StyleProps {
   /**
    * ### corner-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -6013,7 +6013,7 @@ export interface StyleProps {
   /**
    * ### corner-start-end-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -6027,7 +6027,7 @@ export interface StyleProps {
   /**
    * ### corner-start-start-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -6041,7 +6041,7 @@ export interface StyleProps {
   /**
    * ### corner-top-left-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -6055,7 +6055,7 @@ export interface StyleProps {
   /**
    * ### corner-top-right-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *
@@ -6069,7 +6069,7 @@ export interface StyleProps {
   /**
    * ### corner-top-shape
    *
-   * The <code>corner-shape</code> CSS property sets the shape of an element's corners when using <code>border-radius</code>, allowing for shapes other than rounded corners. For example, <code>corner-shape: squircle</code> is a shape in between a square and rounded corner.
+   * The <code>corner-shape</code> CSS property sets the shape of an element's <code>border-radius</code> corners, setting shapes other than round. It's a shorthand for many properties that shape corners (as in <code>corner-top-left-shape</code> or <code>corner-block-start-shape</code>, <code>corner-top-shape</code>, or <code>corner-inline-start-shape</code>).
    *
    * @baseline `Limited available`
    *

@@ -1,4 +1,5 @@
 import type { FC } from "react"
+import { MotionConfig, MotionGlobalConfig } from "motion/react"
 import { page, render } from "#test/browser"
 import { Snacks } from "./snacks"
 import { useSnacks } from "./use-snacks"
@@ -29,6 +30,7 @@ const TestComponent: FC<{
 describe("<Snacks />", () => {
   afterEach(() => {
     vi.useRealTimers()
+    MotionGlobalConfig.skipAnimations = false
   })
 
   test("renders with direction end", async () => {
@@ -156,7 +158,7 @@ describe("<Snacks />", () => {
   test("pauses duration on mouse enter and resumes on mouse leave", async () => {
     vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
 
-    const DURATION = 2000
+    const DURATION = 200
 
     const TestHover: FC = () => {
       const { snack, snacks } = useSnacks()
@@ -199,6 +201,139 @@ describe("<Snacks />", () => {
 
     await vi.advanceTimersByTimeAsync(DURATION + 1000)
 
-    await expect.element(snackTitle.query()).not.toBeInTheDocument()
+    await expect.element(snackTitle).not.toBeInTheDocument()
+  })
+
+  test("starts dismiss timer after enter animation completes", async () => {
+    vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
+
+    const DURATION = 200
+    const onCloseComplete = vi.fn()
+
+    const TestShortDuration: FC = () => {
+      const { snack, snacks } = useSnacks()
+
+      return (
+        <>
+          <button
+            onClick={() =>
+              snack({
+                description: "Short duration",
+                duration: DURATION,
+                title: "Short snack",
+                onCloseComplete,
+              })
+            }
+          >
+            Add
+          </button>
+          <Snacks snacks={snacks} />
+        </>
+      )
+    }
+
+    const { user } = await render(<TestShortDuration />)
+
+    await user.click(page.getByRole("button", { name: "Add" }))
+
+    const snackTitle = page.getByText("Short snack")
+
+    await expect.element(snackTitle).toBeInTheDocument()
+
+    await vi.advanceTimersByTimeAsync(DURATION)
+
+    await expect.element(snackTitle).toBeInTheDocument()
+
+    await expect
+      .element(page.getByRole("listitem"))
+      .toHaveStyle({ opacity: "1" })
+
+    await vi.advanceTimersByTimeAsync(DURATION)
+
+    await expect.element(snackTitle).not.toBeInTheDocument()
+    await vi.waitFor(() => expect(onCloseComplete).toHaveBeenCalledTimes(1))
+  })
+
+  test("auto-dismisses when reducedMotion is always", async () => {
+    vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
+
+    const DURATION = 200
+
+    const TestReducedMotion: FC = () => {
+      const { snack, snacks } = useSnacks()
+
+      return (
+        <MotionConfig reducedMotion="always">
+          <button
+            onClick={() =>
+              snack({
+                description: "Reduced motion",
+                duration: DURATION,
+                title: "Reduced snack",
+              })
+            }
+          >
+            Add
+          </button>
+          <Snacks snacks={snacks} />
+        </MotionConfig>
+      )
+    }
+
+    const { user } = await render(<TestReducedMotion />)
+
+    await user.click(page.getByRole("button", { name: "Add" }))
+
+    const snackTitle = page.getByText("Reduced snack")
+
+    await expect.element(snackTitle).toBeInTheDocument()
+
+    await expect
+      .element(page.getByRole("listitem"))
+      .toHaveStyle({ opacity: "1" })
+
+    await vi.advanceTimersByTimeAsync(DURATION)
+
+    await expect.element(snackTitle).not.toBeInTheDocument()
+  })
+
+  test("auto-dismisses when animations are skipped", async () => {
+    MotionGlobalConfig.skipAnimations = true
+    vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
+
+    const DURATION = 200
+
+    const TestSkipAnimations: FC = () => {
+      const { snack, snacks } = useSnacks()
+
+      return (
+        <>
+          <button
+            onClick={() =>
+              snack({
+                description: "Instant",
+                duration: DURATION,
+                title: "Instant snack",
+              })
+            }
+          >
+            Add
+          </button>
+          <Snacks snacks={snacks} />
+        </>
+      )
+    }
+
+    const { user } = await render(<TestSkipAnimations />)
+
+    await user.click(page.getByRole("button", { name: "Add" }))
+
+    const snackTitle = page.getByText("Instant snack")
+
+    await expect.element(snackTitle).toBeInTheDocument()
+
+    await vi.advanceTimersByTimeAsync(DURATION)
+
+    await expect.element(snackTitle).not.toBeInTheDocument()
   })
 })

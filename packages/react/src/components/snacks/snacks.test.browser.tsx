@@ -240,14 +240,12 @@ describe("<Snacks />", () => {
     await expect.element(snackTitle).toBeInTheDocument()
     await expect.element(snackItem).not.toHaveStyle({ opacity: "1" })
 
-    snackItem
-      .element()
-      .dispatchEvent(
-        new MouseEvent("mouseover", {
-          bubbles: true,
-          relatedTarget: document.body,
-        }),
-      )
+    snackItem.element().dispatchEvent(
+      new MouseEvent("mouseover", {
+        bubbles: true,
+        relatedTarget: document.body,
+      }),
+    )
 
     await vi.advanceTimersByTimeAsync(DURATION + 1000)
 
@@ -257,14 +255,12 @@ describe("<Snacks />", () => {
 
     await expect.element(snackTitle).toBeInTheDocument()
 
-    snackItem
-      .element()
-      .dispatchEvent(
-        new MouseEvent("mouseout", {
-          bubbles: true,
-          relatedTarget: document.body,
-        }),
-      )
+    snackItem.element().dispatchEvent(
+      new MouseEvent("mouseout", {
+        bubbles: true,
+        relatedTarget: document.body,
+      }),
+    )
 
     await vi.advanceTimersByTimeAsync(DURATION + 1000)
 

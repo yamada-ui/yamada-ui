@@ -31,12 +31,11 @@ jobs:
       chromium: ${{ steps.changed-files.outputs.chromium_any_changed }}
       firefox: ${{ steps.changed-files.outputs.firefox_any_changed }}
       webkit: ${{ steps.changed-files.outputs.webkit_any_changed }}
-      image: ${{ steps.image.outputs.image }}
     steps:
       - name: Checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 0
+          fetch-depth: 2
           persist-credentials: false
 
       - name: Check modified files
@@ -70,19 +69,10 @@ jobs:
               - '!packages/react/src/**/*.stories.{ts,tsx}'
               - '!packages/react/src/**/*.@(test|test.chromium|test.firefox).{ts,tsx,mts}'
 
-      - name: Resolve browser image
-        id: image
-        run: |
-          version=$(sed -n 's/^  playwright: //p' pnpm-workspace.yaml)
-          echo "image=mcr.microsoft.com/playwright:v${version}-noble" >> "$GITHUB_OUTPUT"
-
   test_react:
     name: React - ${{ matrix.name }} ${{ matrix.shard_index }}/4
     needs: prepare
     runs-on: ubuntu-24.04
-    container:
-      image: ${{ matrix.env != 'jsdom' && (inputs.TURBO_SCM_BASE == '' || needs.prepare.outputs.full == 'true' || needs.prepare.outputs[matrix.env] == 'true') && needs.prepare.outputs.image || '' }} # zizmor: ignore[unpinned-images] Version is resolved from pnpm-workspace.yaml.
-      options: --user 1001 --init --ipc=host
     timeout-minutes: 10
     env:
       VITEST_CHROMIUM_GC_DISK_THRESHOLD_GB: ${{ matrix.env == 'chromium' && 'Infinity' || '' }}
@@ -104,12 +94,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
-          fetch-depth: 0
+          fetch-depth: 2
           persist-credentials: false
 
       - name: Install
         if: inputs.TURBO_SCM_BASE == '' || needs.prepare.outputs.full == 'true' || needs.prepare.outputs[matrix.env] == 'true'
         uses: $/.github/composite-actions/install
+
+      - name: Cache Playwright browsers
+        if: matrix.env != 'jsdom' && (inputs.TURBO_SCM_BASE == '' || needs.prepare.outputs.full == 'true' || needs.prepare.outputs[matrix.env] == 'true')
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ matrix.env }}-${{ hashFiles('pnpm-workspace.yaml') }}
+
+      - name: Install Playwright browser
+        if: matrix.env != 'jsdom' && (inputs.TURBO_SCM_BASE == '' || needs.prepare.outputs.full == 'true' || needs.prepare.outputs[matrix.env] == 'true')
+        run: pnpm -C packages/react exec playwright install ${{ matrix.env }}
 
       - name: Run test (full)
         if: inputs.TURBO_SCM_BASE == '' || needs.prepare.outputs.full == 'true'

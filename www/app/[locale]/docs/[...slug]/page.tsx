@@ -21,7 +21,12 @@ export function generateStaticParams({
 }: {
   params: { locale: string }
 }) {
-  return getDocs(params.locale).map(({ slug }) => ({ slug }))
+  const shards = Number(process.env.WWW_BUILD_SHARDS) || 1
+  const shard = Number(process.env.WWW_BUILD_SHARD) || 0
+
+  return getDocs(params.locale)
+    .filter((_, index) => index % shards === shard)
+    .map(({ slug }) => ({ slug }))
 }
 
 export async function generateMetadata({

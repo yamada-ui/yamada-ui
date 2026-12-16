@@ -16,6 +16,7 @@
     },
     "build:next": {
       "dependsOn": ["^build", "build:content"],
+      "env": ["WWW_BUILD_SHARDS", "WWW_BUILD_SHARD"],
       "inputs": [
         "**/*.{ts,tsx,mts,mdx,json}",
         ".velite/**",

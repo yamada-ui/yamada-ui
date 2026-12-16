@@ -2,4 +2,4 @@
 "@yamada-ui/react": patch
 ---
 
-Fixed `Snacks` dismiss timer starting after the enter animation completes.
+Fixed the `Snacks` dismiss timer to start after the enter animation completes.

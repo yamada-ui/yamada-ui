@@ -204,6 +204,73 @@ describe("<Snacks />", () => {
     await expect.element(snackTitle).not.toBeInTheDocument()
   })
 
+  test("pauses duration when hovered during enter animation", async () => {
+    vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
+
+    const DURATION = 200
+
+    const TestHoverDuringEnter: FC = () => {
+      const { snack, snacks } = useSnacks()
+
+      return (
+        <>
+          <button
+            onClick={() =>
+              snack({
+                description: "Hover me",
+                duration: DURATION,
+                title: "Hover during enter",
+              })
+            }
+          >
+            Add
+          </button>
+          <Snacks snacks={snacks} />
+        </>
+      )
+    }
+
+    const { user } = await render(<TestHoverDuringEnter />)
+
+    await user.click(page.getByRole("button", { name: "Add" }))
+
+    const snackItem = page.getByRole("listitem")
+    const snackTitle = page.getByText(/^Hover during enter$/)
+
+    await expect.element(snackTitle).toBeInTheDocument()
+    await expect.element(snackItem).not.toHaveStyle({ opacity: "1" })
+
+    snackItem
+      .element()
+      .dispatchEvent(
+        new MouseEvent("mouseover", {
+          bubbles: true,
+          relatedTarget: document.body,
+        }),
+      )
+
+    await vi.advanceTimersByTimeAsync(DURATION + 1000)
+
+    await expect.element(snackItem).toHaveStyle({ opacity: "1" })
+
+    await vi.advanceTimersByTimeAsync(DURATION + 1000)
+
+    await expect.element(snackTitle).toBeInTheDocument()
+
+    snackItem
+      .element()
+      .dispatchEvent(
+        new MouseEvent("mouseout", {
+          bubbles: true,
+          relatedTarget: document.body,
+        }),
+      )
+
+    await vi.advanceTimersByTimeAsync(DURATION + 1000)
+
+    await expect.element(snackTitle).not.toBeInTheDocument()
+  })
+
   test("starts dismiss timer after enter animation completes", async () => {
     vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
 

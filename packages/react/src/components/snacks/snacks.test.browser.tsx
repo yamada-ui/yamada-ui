@@ -267,11 +267,48 @@ describe("<Snacks />", () => {
     await expect.element(snackTitle).not.toBeInTheDocument()
   })
 
+  test("calls onCloseComplete after exit animation", async () => {
+    const onCloseComplete = vi.fn()
+
+    const TestCloseComplete: FC = () => {
+      const { snack, snacks } = useSnacks()
+
+      return (
+        <>
+          <button
+            onClick={() =>
+              snack({
+                description: "Close me",
+                title: "Close complete",
+                onCloseComplete,
+              })
+            }
+          >
+            Add
+          </button>
+          <Snacks snacks={snacks} />
+        </>
+      )
+    }
+
+    const { user } = await render(<TestCloseComplete />)
+
+    await user.click(page.getByRole("button", { name: "Add" }))
+
+    await expect.element(page.getByText("Close complete")).toBeInTheDocument()
+
+    await user.click(page.getByRole("button", { name: "Close" }))
+
+    await expect
+      .element(page.getByText("Close complete"))
+      .not.toBeInTheDocument()
+    await vi.waitFor(() => expect(onCloseComplete).toHaveBeenCalledOnce())
+  })
+
   test("starts dismiss timer after enter animation completes", async () => {
     vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] })
 
     const DURATION = 200
-    const onCloseComplete = vi.fn()
 
     const TestShortDuration: FC = () => {
       const { snack, snacks } = useSnacks()
@@ -284,7 +321,6 @@ describe("<Snacks />", () => {
                 description: "Short duration",
                 duration: DURATION,
                 title: "Short snack",
-                onCloseComplete,
               })
             }
           >
@@ -314,7 +350,6 @@ describe("<Snacks />", () => {
     await vi.advanceTimersByTimeAsync(DURATION)
 
     await expect.element(snackTitle).not.toBeInTheDocument()
-    await vi.waitFor(() => expect(onCloseComplete).toHaveBeenCalledTimes(1))
   })
 
   test("auto-dismisses when reducedMotion is always", async () => {

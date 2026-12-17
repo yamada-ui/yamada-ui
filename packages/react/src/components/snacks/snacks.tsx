@@ -1,5 +1,6 @@
 "use client"
 
+import type { AnimationDefinition } from "motion/react"
 import type { Dispatch, RefObject, SetStateAction } from "react"
 import type { CSSProps, HTMLStyledProps, SimpleDirection } from "../../core"
 import type { Merge } from "../../utils"
@@ -194,7 +195,7 @@ const Snack = withContext<"div", SnackProps>(
     variant = "plain",
     closable = true,
     description,
-    duration: durationProp = null,
+    duration = null,
     loadingScheme,
     status,
     title,
@@ -209,34 +210,46 @@ const Snack = withContext<"div", SnackProps>(
     onCloseComplete,
     ...rest
   }) => {
-    const [duration, setDuration] = useState(durationProp)
+    const [opened, setOpened] = useState(false)
+    const [paused, setPaused] = useState(false)
     const present = useIsPresent()
     const onClose = present ? onCloseProp : noop
 
+    const onAnimationComplete = useCallback(
+      (definition: AnimationDefinition) => {
+        if (definition === "animate") setOpened(true)
+      },
+      [],
+    )
+
     const onMouseEnter = useCallback(() => {
-      setDuration(null)
+      setPaused(true)
     }, [])
 
     const onMouseLeave = useCallback(() => {
-      setDuration(durationProp)
-    }, [durationProp])
+      setPaused(false)
+    }, [])
 
     useUpdateEffect(() => {
       if (!present) onCloseComplete?.()
     }, [present])
 
-    useUpdateEffect(() => {
-      setDuration(durationProp)
-    }, [durationProp])
+    useTimeout(onClose, opened && !paused ? duration : null)
 
-    useTimeout(onClose, duration)
+    const rootProps = {
+      ...rest,
+      onAnimationComplete: handlerAll(
+        rest.onAnimationComplete,
+        onAnimationComplete,
+      ),
+    }
 
     return (
       <Alert.Root
         as={motion.div}
         variant={variant}
         status={status}
-        {...rest}
+        {...rootProps}
         onMouseEnter={handlerAll(rest.onMouseEnter, onMouseEnter)}
         onMouseLeave={handlerAll(rest.onMouseLeave, onMouseLeave)}
       >

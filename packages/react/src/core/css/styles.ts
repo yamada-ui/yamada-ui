@@ -2859,7 +2859,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-name
    */
@@ -2869,7 +2870,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope
    */
@@ -9642,7 +9644,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-anchor
    */
@@ -9654,7 +9657,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-area
    */
@@ -9664,7 +9668,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try
    */
@@ -9674,7 +9679,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-fallbacks
    */
@@ -9686,7 +9692,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-order
    */
@@ -9698,7 +9705,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-visibility
    */
@@ -11619,7 +11627,8 @@ export interface StyleProps {
    *
    * The <code>text-box</code> CSS property sets the spacing above and below text based on a font's typographic features. For example, <code>text-box: trim-both ex alphabetic</code> trims the top to the top of the letter x and the bottom to the bottom of most letters, without descenders.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-08-18
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box
    */
@@ -11629,7 +11638,8 @@ export interface StyleProps {
    *
    * The <code>text-box</code> CSS property sets the spacing above and below text based on a font's typographic features. For example, <code>text-box: trim-both ex alphabetic</code> trims the top to the top of the letter x and the bottom to the bottom of most letters, without descenders.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-08-18
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-edge
    */
@@ -11639,7 +11649,8 @@ export interface StyleProps {
    *
    * The <code>text-box</code> CSS property sets the spacing above and below text based on a font's typographic features. For example, <code>text-box: trim-both ex alphabetic</code> trims the top to the top of the letter x and the bottom to the bottom of most letters, without descenders.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-08-18
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-trim
    */

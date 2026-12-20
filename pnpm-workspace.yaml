@@ -27,24 +27,24 @@ catalog:
   eslint: ^10.16.0
   "eslint-plugin-unused-imports": ^4.4.1
   motion: ^12.43.0
-  next: ^16.5.0
+  next: ^16.5.1
   oxlint: ^1.96.0
   oxlint-tsgolint: ^0.25.0
   ora: ^9.4.0
-  oxfmt: ^0.81.0
-  playwright: 1.65.2
+  oxfmt: ^0.82.0
+  playwright: 1.66.0
   picocolors: ^1.1.1
   prettier: ^3.10.2
   react: ^19.3.1
   react-dom: ^19.3.1
   react-hook-form: ^7.93.0
   react-icons: ^5.7.0
-  rimraf: ^6.1.4
+  rimraf: ^6.1.5
   scroll-into-view-if-needed: ^3.2.1
   sucrase: ^3.35.1
-  tsx: ^4.23.15
+  tsx: ^4.23.16
   typescript: ^6.0.3
-  vite: ^8.4.1
+  vite: ^8.4.2
   vitest: ^5.1.2
   vitest-axe: ^0.1.0
   yamljs: ^0.3.0

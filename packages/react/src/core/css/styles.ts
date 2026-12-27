@@ -2823,7 +2823,8 @@ export interface StyleProps {
    *
    * The <code>alignment-baseline</code> CSS property sets which baseline of an element is aligned with the corresponding baseline of its parent.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-07-21
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline
    */
@@ -2859,7 +2860,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-name
    */
@@ -2869,7 +2871,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope
    */
@@ -7213,7 +7216,8 @@ export interface StyleProps {
    *
    * The <code>hyphenate-limit-chars</code> CSS property sets the number of characters in a word before it is hyphenated and the minimum number of characters on either side of the hyphen.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-14
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-limit-chars
    */
@@ -9642,7 +9646,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-anchor
    */
@@ -9654,7 +9659,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-area
    */
@@ -9664,7 +9670,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try
    */
@@ -9674,7 +9681,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-fallbacks
    */
@@ -9686,7 +9694,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-order
    */
@@ -9698,7 +9707,8 @@ export interface StyleProps {
    *
    * Anchor positioning places an element based on the position of another element. For example, you can place a tooltip next to the content it references.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-08
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-visibility
    */
@@ -11619,7 +11629,8 @@ export interface StyleProps {
    *
    * The <code>text-box</code> CSS property sets the spacing above and below text based on a font's typographic features. For example, <code>text-box: trim-both ex alphabetic</code> trims the top to the top of the letter x and the bottom to the bottom of most letters, without descenders.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-08-18
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box
    */
@@ -11629,7 +11640,8 @@ export interface StyleProps {
    *
    * The <code>text-box</code> CSS property sets the spacing above and below text based on a font's typographic features. For example, <code>text-box: trim-both ex alphabetic</code> trims the top to the top of the letter x and the bottom to the bottom of most letters, without descenders.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-08-18
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-edge
    */
@@ -11639,7 +11651,8 @@ export interface StyleProps {
    *
    * The <code>text-box</code> CSS property sets the spacing above and below text based on a font's typographic features. For example, <code>text-box: trim-both ex alphabetic</code> trims the top to the top of the letter x and the bottom to the bottom of most letters, without descenders.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-08-18
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-trim
    */
@@ -12420,7 +12433,8 @@ export interface StyleProps {
    *
    * The <code>user-select</code> CSS property controls which elements can be selected by the user.
    *
-   * @baseline `Limited available`
+   * @baseline `Newly available`
+   * @newly_available_date 2026-12-14
    *
    * @see https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/user-select
    */
